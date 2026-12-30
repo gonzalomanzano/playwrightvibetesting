@@ -1,0 +1,3 @@
+{
+  "install": "DEBIAN_FRONTEND=noninteractive bash -euo pipefail -c 'npm ci --no-audit --no-fund && npx playwright install --with-deps chromium firefox webkit'"
+}
